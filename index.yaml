@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  cupcatcafe:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-03-06T10:45:59.217199127+01:00"
+    description: A Helm chart for Kubernetes
+    digest: 0bfbe01b584dee6ff5e8362c66228f1271c82fbe500d413d987df2b90a51da20
+    name: cupcatcafe
+    type: application
+    urls:
+    - https://vgagla.github.io/helm-charts/cupcatcafe-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-03-06T10:45:59.21647304+01:00"
